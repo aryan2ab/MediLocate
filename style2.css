@@ -1,0 +1,174 @@
+/* Reset and Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body, html {
+  height: 100%;
+  background-color: #f4f4f4;
+  overflow: hidden;
+}
+
+/* Fix Map Display */
+#map {
+  width: 100%;
+  height: 100vh;
+  background: #ddd; /* Fallback */
+}
+
+/* Title Styling */
+.title {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 24px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: white;
+  background-color: #683c79;
+  border-radius: 40px;
+  padding: 12px 18px;
+  opacity: 0.9;
+  z-index: 10;
+}
+
+/* Search Container */
+.search-container {
+  width: 350px;
+  height: 50px;
+  background-color: #22aa22;
+  position: absolute;
+  z-index: 10;
+  top: 80px;
+  left: 20px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  color: white;
+}
+
+.search input {
+  width: 80%;
+  font-size: 16px;
+  border: none;
+  background-color: transparent;
+  color: white;
+  padding: 5px;
+}
+
+.search input:focus {
+  outline: none;
+  color: white;
+}
+
+.search input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.search i {
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Hospital List Container */
+.hospitals-list-container {
+  width: 350px;
+  background-color: white;
+  position: absolute;
+  z-index: 10;
+  top: 140px;
+  left: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  height: calc(100vh - 180px);
+  overflow: hidden;
+}
+
+.hospitals-list {
+  padding: 15px;
+  height: 100%;
+  overflow-y: auto;
+}
+
+/* Hospital List Items */
+.hospital-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-bottom: 1px solid lightgray;
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.hospital-container:hover {
+  background-color: #f0f0f0;
+}
+
+/* Hospital Info */
+.hospital-info-container {
+  flex-grow: 1;
+  padding-left: 10px;
+}
+
+.hospital-name {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.hospital-address {
+  font-size: 14px;
+  color: #666;
+  margin-top: 4px;
+}
+
+/* Phone Number */
+.hospital-phone-number {
+  margin-top: 5px;
+  color: #007bff;
+}
+
+/* Number Circle */
+.hospital-number {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(89, 185, 153);
+  border-radius: 50%;
+  color: white;
+  font-weight: bold;
+}
+
+/* Scrollbar Styling */
+.hospitals-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.hospitals-list::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+.hospitals-list::-webkit-scrollbar-track {
+  background: #f4f4f4;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .search-container, .hospitals-list-container {
+      width: 90%;
+      left: 5%;
+  }
+
+  .title {
+      left: 5%;
+  }
+}

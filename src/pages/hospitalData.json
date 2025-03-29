@@ -1,0 +1,286 @@
+[
+    {
+        "id": 1,
+        "name": "Apollo Hospital",
+        "latitude": 20.3058,
+        "longitude": 85.832,
+        "specialitiesAvailable": "General Medicine",
+        "address": "Bhubaneswar, Odisha, India"
+    },
+    {
+        "id": 2,
+        "name": "Manipal Hospital",
+        "latitude": 20.2601,
+        "longitude": 85.7775,
+        "specialitiesAvailable": "Orthopaedics",
+        "address": "Bhubaneswar, Odisha, India"
+    },
+    {
+        "id": 3,
+        "name": "CARE Hospital",
+        "latitude": 20.3216,
+        "longitude": 85.8131,
+        "specialitiesAvailable": "Cardiology",
+        "address": "Bhubaneswar, Odisha, India"
+    },
+    {
+        "id": 4,
+        "name": "SUM Hospital",
+        "latitude": 20.2566,
+        "longitude": 85.7617,
+        "specialitiesAvailable": "General Medicine",
+        "address": "Bhubaneswar, Odisha, India"
+    },
+    {
+        "id": 5,
+        "name": "Dr. Mohan's Diabetes Specialities Centre",
+        "latitude": 20.0,
+        "longitude": 17.0,
+        "specialitiesAvailable": "General Medicine",
+        "address": "Bhubaneswar, Odisha, India"
+    },
+    {
+        "id": 6,
+        "name": "Angel Health Care",
+        "latitude": 20.2995,
+        "longitude": 85.8242,
+        "specialitiesAvailable": "Dental",
+        "address": "Bhubaneswar, Odisha, India"
+    },
+    {
+        "id": 7,
+        "name": "AMRI Hospital",
+        "latitude": 20.2604,
+        "longitude": 85.7776,
+        "specialitiesAvailable": "Cardiology",
+        "address": "Bhubaneswar, Odisha, India"
+    },
+    {
+        "id": 8,
+        "name": "Utkal Hospital",
+        "latitude": 20.3227,
+        "longitude": 85.8004,
+        "specialitiesAvailable": "Orthopaedics",
+        "address": "Bhubaneswar, Odisha, India"
+    },
+    {
+        "id": 9,
+        "name": "GENESIS HEALING CENTRE",
+        "latitude": 20.3642,
+        "longitude": 85.8263,
+        "specialitiesAvailable": "Dental",
+        "address": "Bhubaneswar, Odisha, India"
+    },
+    {
+        "id": 10,
+        "name": "USTHI Hospital",
+        "latitude": 20.2936,
+        "longitude": 85.8113,
+        "specialitiesAvailable": "General Medicine",
+        "address": "Bhubaneswar, Odisha, India"
+    },
+        {
+            "id": 11,
+            "name": "Ashwini Hospital",
+            "latitude": 20.4682,
+            "longitude": 85.8793,
+            "specialitiesAvailable": "Orthopaedics, Cardiology, General Medicine",
+            "address": "Cuttack, Odisha, India"
+        },
+        {
+            "id": 12,
+            "name": "Sunshine Hospital",
+            "latitude": 20.2961,
+            "longitude": 85.8245,
+            "specialitiesAvailable": "Orthopaedics, Cardiology, General Medicine",
+            "address": "Bhubaneswar, Odisha, India"
+        },
+        {
+            "id": 13,
+            "name": "SCB Medical College and Hospital",
+            "latitude": 20.4625,
+            "longitude": 85.8828,
+            "specialitiesAvailable": "Orthopaedics, Cardiology, General Medicine, Dental",
+            "address": "Cuttack, Odisha, India"
+        },
+        {
+            "id": 14,
+            "name": "Kalinga Institute of Medical Sciences (KIMS)",
+            "latitude": 20.3553,
+            "longitude": 85.8195,
+            "specialitiesAvailable": "Orthopaedics, Cardiology, General Medicine, Dental",
+            "address": "Bhubaneswar, Odisha, India"
+        },
+        {
+            "id": 15,
+            "name": "Hi-Tech Medical College & Hospital",
+            "latitude": 20.2961,
+            "longitude": 85.8245,
+            "specialitiesAvailable": "Orthopaedics, Cardiology, General Medicine, Dental",
+            "address": "Bhubaneswar, Odisha, India"
+        },
+        
+            {
+                "id": 16,
+                "name": "E-24 Hospital",
+                "latitude": 19.8135,
+                "longitude": 85.8312,
+                "specialitiesAvailable": "General Medicine",
+                "address": "Tulasi Bhawan, Mochi Sahi Square, Puri, Odisha, India"
+            },
+            {
+                "id": 17,
+                "name": "RamaMani Multi Speciality Hospital",
+                "latitude": 19.8135,
+                "longitude": 85.8312,
+                "specialitiesAvailable": "General Medicine",
+                "address": "Balighat, Puri, Odisha, India"
+            },
+            {
+                "id": 18,
+                "name": "Konark Primary Health Centre (PHC)",
+                "latitude": 19.8876,
+                "longitude": 86.0945,
+                "specialitiesAvailable": "General Medicine",
+                "address": "Konark, Puri, Odisha, India"
+            },
+            {
+                "id": 19,
+                "name": "Puri Government Hospital",
+                "latitude": 19.8135,
+                "longitude": 85.8312,
+                "specialitiesAvailable": "General Medicine",
+                "address": "National Highway 203, Puri, Odisha, India"
+            },
+            {
+                "id": 20,
+                "name": "TB & ID Hospital",
+                "latitude": 19.8135,
+                "longitude": 85.8312,
+                "specialitiesAvailable": "General Medicine",
+                "address": "Near Ice Factory, Red Cross Road, Puri, Odisha, India"
+            },
+            {
+                "id": 21,
+                "name": "Sanjeevani Hospital",
+                "latitude": 19.8135,
+                "longitude": 85.8312,
+                "specialitiesAvailable": "General Medicine",
+                "address": "Chaitanya Vihar, Bus Stand, Puri, Odisha, India"
+            },
+            {
+                "id": 22,
+                "name": "Gopinath Hospital",
+                "latitude": 19.8135,
+                "longitude": 85.8312,
+                "specialitiesAvailable": "General Medicine",
+                "address": "Block Square, Sakhigopal, Puri, Odisha, India"
+            },
+            {
+                "id": 23,
+                "name": "Charichhak UPHC",
+                "latitude": 19.8135,
+                "longitude": 85.8312,
+                "specialitiesAvailable": "General Medicine",
+                "address": "Charichhak, Puri, Odisha, India"
+            },
+            {
+                "id": 24,
+                "name": "Khandasahi PHC",
+                "latitude": 19.8135,
+                "longitude": 85.8312,
+                "specialitiesAvailable": "General Medicine",
+                "address": "Khandashi, Puri, Odisha, India"
+            },
+            {
+                "id": 25,
+                "name": "Astarang PHC",
+                "latitude": 19.8135,
+                "longitude": 85.8312,
+                "specialitiesAvailable": "General Medicine",
+                "address": "Astarang, Puri, Odisha, India"
+            },
+                {
+                    "id": 26,
+                    "name": "Shree Hospital",
+                    "latitude": 20.3112,
+                    "longitude": 85.8197,
+                    "specialitiesAvailable": "Orthopaedics",
+                    "address": "Bhubaneswar, Odisha, India"
+                },
+                {
+                    "id": 27,
+                    "name": "Sparsh Hospital",
+                    "latitude": 20.2945,
+                    "longitude": 85.8310,
+                    "specialitiesAvailable": "Orthopaedics",
+                    "address": "Bhubaneswar, Odisha, India"
+                },
+                {
+                    "id": 28,
+                    "name": "Capital Hospital",
+                    "latitude": 20.2671,
+                    "longitude": 85.8433,
+                    "specialitiesAvailable": "Orthopaedics",
+                    "address": "Bhubaneswar, Odisha, India"
+                },
+                {
+                    "id": 29,
+                    "name": "Neelachal Hospital",
+                    "latitude": 20.3021,
+                    "longitude": 85.8154,
+                    "specialitiesAvailable": "Orthopaedics",
+                    "address": "Bhubaneswar, Odisha, India"
+                },
+                {
+                    "id": 30,
+                    "name": "Aditya Care Hospital",
+                    "longitude": 85.8226,
+                    "specialitiesAvailable": "Orthopaedics",
+                    "address": "Bhubaneswar, Odisha, India"
+                },
+                {
+                    "id": 31,
+                    "name": "Kanungo Institute of Diabetes Specialities (KIDS)",
+                    "latitude": 20.2748,
+                    "longitude": 85.8370,
+                    "specialitiesAvailable": "Orthopaedics",
+                    "address": "Bhubaneswar, Odisha, India"
+                },
+                {
+                    "id": 32,
+                    "name": "Panda Curie Cancer Hospital",
+                    "latitude": 20.2703,
+                    "longitude": 85.8452,
+                    "specialitiesAvailable": "Orthopaedics",
+                    "address": "Cuttack, Odisha, India"
+                },
+                {
+                    "id": 33,
+                    "name": "Utkal Institute of Medical Sciences",
+                    "latitude": 20.2904,
+                    "longitude": 85.8296,
+                    "specialitiesAvailable": "Orthopaedics",
+                    "address": "Bhubaneswar, Odisha, India"
+                },
+                {
+                    "id": 34,
+                    "name": "Puri Orthopaedic & Trauma Care",
+                    "latitude": 19.8075,
+                    "longitude": 85.8221,
+                    "specialitiesAvailable": "Orthopaedics",
+                    "address": "Puri, Odisha, India"
+                },
+                {
+                    "id": 35,
+                    "name": "Jagannath Hospital",
+                    "latitude": 19.8131,
+                    "longitude": 85.8295,
+                    "specialitiesAvailable": "Orthopaedics",
+                    "address": "Puri, Odisha, India"
+                }
+            ]
+            
+        
+        
+  

@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('https://source.unsplash.com/1600x900/?healthcare,hospital') no-repeat center center/cover;
+    backdrop-filter: blur(5px);
+}
+
+.login-signup-main {
+    display: flex;
+    width: 80%;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.login-signup-left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 51, 142, 0.8);
+    color: white;
+    padding: 20px;
+}
+
+.login-signup-left img {
+    width: 80%;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.login-signup-right {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+}
+
+.login-signup-logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login-signup-logo img {
+    width: 50px;
+}
+
+.login-signup-center {
+    text-align: center;
+}
+
+.login-signup-center h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #00338e;
+    font-weight: 700;
+}
+
+.login-signup-center p {
+    font-size: 1.6rem;
+    color: #eee;
+    margin-bottom: 20px;
+}
+
+form input[type='email'],
+form input[type='password'] {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 16px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.6rem;
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+    backdrop-filter: blur(5px);
+    outline: none;
+    transition: 0.3s;
+}
+
+form input[type='email']:focus,
+form input[type='password']:focus {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.pass-input-div {
+    position: relative;
+}
+
+.pass-input-div i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 1.6rem;
+    color: white;
+}
+
+.login-signup-center-options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.remember-div {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.forgot-pass-link {
+    color: #ffcc00;
+    text-decoration: none;
+}
+
+.forgot-pass-link:hover {
+    text-decoration: underline;
+}
+
+.button {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.6rem;
+    background: #ffcc00;
+    color: #00338e;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #ffd633;
+    transform: scale(1.05);
+}
+
+.login-signup-bottom-p {
+    text-align: center;
+    font-size: 1.4rem;
+    margin-top: 20px;
+    color: white;
+}
+
+.login-signup-bottom-p a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-signup-bottom-p a:hover {
+    text-decoration: underline;
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    text-align: center;
+    font-size: 1.6rem;
+}
+
+.popup button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    background: #00338e;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1.4rem;
+}
+
+.popup button:hover {
+    background: #002266;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
