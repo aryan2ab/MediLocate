@@ -131,7 +131,7 @@ const styles = {
     left: 0,
     width: "100%",
     height: "100%",
-    backgroundImage: `url('https://media-hosting.imagekit.io//f4849c2c15a548c4/emergency.jpg?Expires=1837005503&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=TKvg85U6hZbEXcKxfP7Y5Kmg2oPSR7GWFGFhwvJcECODhFIQhV9vbtaZ1I8QuQbcvJPvzb-rYTyeO9o5PoXXM1eGT6M2KI460x6-62SfBEWHASjdom03Hut-tYmaR5ztayCl3cJiMMpL~lLNieRbRZXgtGMoBBKcXL31hPDLFza03Xw2NZGmbfnyw~di90h~sirqwblBfPh0qnuJGzo-PcAgKKN8LaKA0ZPmdwnEmuVJnaRkBaywHP-UHTC49rZYu1M2AMNAAozJOyVt~zjWvcANMR8XIv7EbB5PO5Cut9fcIJmZHfD6U9h4r08k8Wow6~EEhUamYQEK7a9Pgqiz8g__')`,
+    backgroundImage: `url("/emergency2.png")`, 
     backgroundSize: "cover",
     backgroundPosition: "center",
     backgroundRepeat: "no-repeat",
